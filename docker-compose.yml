@@ -1,0 +1,16 @@
+# MyDash only. LoginLink and CrudApi are separate products: give their
+# addresses during setup, or here.
+services:
+  mydash:
+    image: websvcin/mydash:${MYDASH_TAG:?Set MYDASH_TAG to a version from the Releases page, e.g. 1.0.12}
+    container_name: mydash
+    ports:
+      - "3000:3000"
+    volumes:
+      - mydash-data:/app/data
+    # environment:
+    #   CRUDAPI_BASE_URL: https://crudapi.example.com
+    #   NEXT_PUBLIC_LOGINLINK_BASE_URL: https://login.example.com
+    restart: unless-stopped
+volumes:
+  mydash-data:
