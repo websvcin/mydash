@@ -5,7 +5,7 @@
 MyDash reads the shape of your database and gives you lists, forms, search, summaries, boards and calendars for it.
 People sign in, and each one sees and changes only what their role allows.
 
-📖 **[Documentation](https://websvcin.github.io/mydash/)** · 🚀 [Releases](https://github.com/websvcin/mydash/releases) · 🐳 [Docker Hub](https://hub.docker.com/r/websvcin/mydash) · 📦 [GHCR](https://github.com/websvcin/mydash/pkgs/container/mydash)
+📖 **[Documentation](https://websvcin.github.io/mydash/)** · 🚀 [Releases](https://github.com/websvcin/mydash/releases) · 🐳 [Docker Hub](https://hub.docker.com/r/websvcin/mydash) · 📦 [GHCR](https://github.com/orgs/websvcin/packages/container/package/mydash)
 
 ## What you get
 
