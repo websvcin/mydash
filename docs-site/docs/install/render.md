@@ -9,7 +9,7 @@ Render runs the ready-made image. You don't need a Git repository.
 ## Steps
 
 1. In the Render dashboard, choose **New → Web Service**, then **Existing image**.
-2. Image URL: `docker.io/websvcin/mydash:1.0.12` (use the version you chose).
+2. Image URL: `docker.io/websvcin/mydash:1.0.134` (use the version you chose).
 3. Choose a name and region. Pick a paid instance if people rely on it: free ones sleep when idle and have no disk.
 4. Open **Advanced** and set:
    - **Health check path:** `/api/healthz/`

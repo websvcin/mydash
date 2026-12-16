@@ -2,7 +2,7 @@
 # addresses during setup, or here.
 services:
   mydash:
-    image: websvcin/mydash:${MYDASH_TAG:?Set MYDASH_TAG to a version from the Releases page, e.g. 1.0.12}
+    image: websvcin/mydash:${MYDASH_TAG:?Set MYDASH_TAG to a version from the Releases page, e.g. 1.0.134}
     container_name: mydash
     ports:
       - "3000:3000"

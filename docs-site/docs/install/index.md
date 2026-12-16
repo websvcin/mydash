@@ -23,5 +23,5 @@ Every download is on the [Releases page](https://github.com/websvcin/mydash/rele
 Each ZIP for servers has a `.sha256` file. Put both in one folder and run:
 
 ```bash
-sha256sum -c mydash-v1.0.12.zip.sha256
+sha256sum -c mydash-v1.0.134.zip.sha256
 ```

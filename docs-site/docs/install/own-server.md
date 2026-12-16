@@ -13,7 +13,7 @@ For Linux or Windows with **Node.js 20 or newer** (`node -v` shows it).
    ```bash
    sudo useradd --system --home /opt/mydash mydash
    sudo mkdir -p /opt/mydash
-   sudo unzip mydash-v1.0.12.zip -d /opt/mydash
+   sudo unzip mydash-v1.0.134.zip -d /opt/mydash
    sudo chown -R mydash:mydash /opt/mydash
    ```
 
